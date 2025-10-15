@@ -1,0 +1,12 @@
+phases:
+  APPLY_PATCH:
+  - RUN_TESTS
+  - DOCUMENT_RUN
+  RUN_TESTS:
+  - DOCUMENT_RUN
+  TODO_INJECT:
+  - APPLY_PATCH
+  - RUN_TESTS
+  - DOCUMENT_RUN
+project:
+  id: example
